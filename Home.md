@@ -3,6 +3,8 @@ Welcome to the dynamic_windows wiki!
 Interactive Walls: Dynamic Windows
 ==================================
 
+![Project Image Cover](http://uppix.net/9/1/5/ec70b45f7eb41896629c4d3ea8c4e.png)
+
 by Carlos Sanchez Witt.
 Master Semester Project, SINLAB/LDM, EPFL.
 http://wiki.epfl.ch/sinlab/dynamicwindows2012
@@ -12,3 +14,9 @@ people act in their presence. By having dynamic windows that react to user
 presence, we can create a new type of interaction with architectural structures.
 Furthermore, the binary status of walls and windows is no longer the status 
 quo.
+
+Wikimap
+=======
+* [Setup and Dependencies](https://github.com/sinlab-semester-2012/dynamic_windows/wiki/Setup-and-Dependencies)
+* [Contents & Instructions](https://github.com/sinlab-semester-2012/dynamic_windows/wiki/Contents-&-Instructions)
+* [Development Journal](https://github.com/sinlab-semester-2012/dynamic_windows/wiki/Development-Journal)
