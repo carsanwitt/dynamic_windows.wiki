@@ -13,6 +13,8 @@ presence, we can create a new type of interaction with architectural structures.
 Furthermore, the binary status of walls and windows is no longer the status 
 quo.
 
+Video Report visible [here](http://vimeo.com/sinlab/dynamic-windows-carlos-sanchez-witt-2012).
+
 Wikimap
 =======
 * [Prototype Description](https://github.com/sinlab-semester-2012/dynamic_windows/wiki/Prototype-Description)
