@@ -1,4 +1,3 @@
-
 Interactive Walls: Dynamic Windows
 ==================================
 
@@ -16,6 +15,7 @@ quo.
 
 Wikimap
 =======
+* [Prototype Description](https://github.com/sinlab-semester-2012/dynamic_windows/wiki/Prototype-Description)
 * [Setup and Dependencies](https://github.com/sinlab-semester-2012/dynamic_windows/wiki/Setup-and-Dependencies)
 * [Contents & Instructions](https://github.com/sinlab-semester-2012/dynamic_windows/wiki/Contents-&-Instructions)
 * [Development Journal](https://github.com/sinlab-semester-2012/dynamic_windows/wiki/Development-Journal)
