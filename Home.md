@@ -1,5 +1,3 @@
-Welcome to the dynamic_windows wiki!
-
 Interactive Walls: Dynamic Windows
 ==================================
 
