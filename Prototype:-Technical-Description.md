@@ -2,7 +2,7 @@
 
 The code for running the final prototype can be found under `src/milestone_3_final_prototype/` along with a readme explaining how to use it. I will not review the code in depth in here are is it relatively short and rather self explanatory.
 
-For a description of the behavior of the prototype (it's usage), have a look at this page.
+For a description of the behavior of the prototype (it's usage), have a look at [this page](https://github.com/sinlab-semester-2012/dynamic_windows/wiki/Prototype:-Behavior).
 
 ## Components Disposition
 
