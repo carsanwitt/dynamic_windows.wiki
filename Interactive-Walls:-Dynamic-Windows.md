@@ -15,9 +15,9 @@ quo.
 
 Video Report visible [here](http://vimeo.com/sinlab/dynamic-windows-carlos-sanchez-witt-2012).
 
-Wikimap
-=======
-* [Prototype Description](https://github.com/sinlab-semester-2012/dynamic_windows/wiki/Prototype-Description)
+## Wikimap
+* [Prototype: Behavior](https://github.com/sinlab-semester-2012/dynamic_windows/wiki/Prototype:-Behavior)
+* [Prototype: Technical Description](https://github.com/sinlab-semester-2012/dynamic_windows/wiki/Prototype:-Technical-Description)
 * [Setup and Dependencies](https://github.com/sinlab-semester-2012/dynamic_windows/wiki/Setup-and-Dependencies)
 * [Contents & Instructions](https://github.com/sinlab-semester-2012/dynamic_windows/wiki/Contents-&-Instructions)
 * [Development Journal](https://github.com/sinlab-semester-2012/dynamic_windows/wiki/Development-Journal)
