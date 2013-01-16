@@ -23,3 +23,11 @@ After Installing the mirrored blinds with the servos on their default neutral po
 From these I was able to configure the controller as shown below. Notice the approximations made by the software, specially for the 8-bit values, which are the ones used by the protocol used to send commands to the servos.
 
 ![software values](http://uppix.net/1/2/e/736708dcd955d40044ff2114289d9.png)
+
+## Command Protocol
+
+Once the servos have been configured as described above, we can control them from the serial interface as described in the user's guide, using [a variety of protocols](http://www.pololu.com/docs/0J40/5.c).
+
+I chose to use the Mini SSC Protocol for simplicity. In order to send commands this way, one must simply map angles in the range [0;180] to values between 0 and 255. Mini SSC commands are described under the previous link, and simply consist of byte values corresponding to, in order: `0xFF, servo_port_number, servo_target_8-bit_value`. The code below illustrates this procedure:
+
+![controlling the servos from processing](http://uppix.net/b/7/b/3235260762b727ec12c23985ce050.png)
