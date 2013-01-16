@@ -8,6 +8,8 @@ For a technical description of the prototype, have a look at [this page](https:/
 
 The program will track up to a number of people at a time, but it will only react to the one closer to the prototype. There are three different kinds of behaviors which can be toggled between using the keys 1, 2 and 3.
 
+[This video](https://vimeo.com/57558181) illustrates the three different modes at work.
+
 ### Mode #1: Align with subject's line of sight.
 
 This is the original and most basic mode. The program computes the angle of the subject to the prototype plane at the location of each servo, and orients each blind in that direction, effectively letting the subject see through the prototype.
