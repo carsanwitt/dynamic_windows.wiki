@@ -1,5 +1,9 @@
 ![Final Prototype](http://uppix.net/f/9/b/3d55584ced355c5a0a6c4eee0876f.jpg)
 
+The code for running the final prototype can be found under `src/milestone_3_final_prototype/` along with a readme explaining how to use it. I will not review the code in depth in here are is it relatively short and rather self explanatory.
+
+For a description of the behavior of the prototype (it's usage), have a look at this page.
+
 ## Components Disposition
 
 The general component disposition is show below. The Kinect and Servo Controller are not attached to the prototype itself, unlike the servos which are screwed into the wood.
