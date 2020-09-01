@@ -3,7 +3,7 @@ Development Journal
 
 Week 1:
 - First meeting with Alex, discussion of starting point.
-- Brainstorming, 10 ideas presented (see /doc/interactive_walls_10_ideas.png)
+- Brainstorming, 10 ideas presented [see image here](https://raw.githubusercontent.com/carsanwitt/dynamic_windows/master/doc/interactive_walls_10_ideas.png)
 
 Week 2:
 - Decided on which idea to focus on.

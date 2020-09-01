@@ -1,8 +1,8 @@
-![Final Prototype](http://uppix.net/f/9/b/3d55584ced355c5a0a6c4eee0876f.jpg)
+![Final Prototype](https://raw.githubusercontent.com/wiki/carsanwitt/dynamic_windows/images/final_prototype.jpg)
 
 The code for running the final prototype can be found under `src/milestone_3_final_prototype/` along with a readme explaining how to use it. I will not review the code in depth in here are is it relatively short and rather self explanatory.
 
-For a technical description of the prototype, have a look at [this page](https://github.com/sinlab-semester-2012/dynamic_windows/wiki/Prototype:-Technical-Description).
+For a technical description of the prototype, have a look at [[Prototype - Technical Description]].
 
 # Three occlusion modes.
 
