@@ -16,8 +16,16 @@ quo.
 Video presentation visible on [Vimeo](https://vimeo.com/57203001) and [YouTube](https://youtu.be/nKyu3qlEj_Y).
 
 ## Wikimap
-* [[Prototype - Behavior]]
-* [[Prototype - Technical Description]]
-* [[Setup and Dependencies]]
-* [[Contents & Instructions]]
-* [[Development Journal]]
+- [[Prototype - Behavior]]
+- [[Prototype - Technical Description]]
+- [[Setup and Dependencies]]
+- [[Development Journal]]
+
+## Contents
+
+- src: application code (1 sketch per subfolder)
+- doc: extra documentation (images, pdfs, etc)
+
+## Running Instructions
+
+See README inside application code folder.
