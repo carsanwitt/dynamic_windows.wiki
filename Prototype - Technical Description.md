@@ -34,4 +34,4 @@ Once the servos have been configured as described above, we can control them fro
 
 I chose to use the Mini SSC Protocol for simplicity. In order to send commands this way, one must simply map angles in the range [0;180] to values between 0 and 255. Mini SSC commands are described under the previous link, and simply consist of byte values corresponding to, in order: `0xFF, servo_port_number, servo_target_8-bit_value`. The code below illustrates this procedure:
 
-![controlling the servos from processing](codefororient.png)
+![controlling the servos from processing](https://raw.githubusercontent.com/wiki/carsanwitt/dynamic_windows/images/codefororient.png)

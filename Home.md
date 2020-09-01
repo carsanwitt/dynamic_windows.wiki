@@ -5,7 +5,6 @@ Interactive Walls: Dynamic Windows
 
 by Carlos Sanchez Witt.
 Master Semester Project, SINLAB/LDM, EPFL.
-https://carsanwitt.myportfolio.com/interactive-walls-dynamic-windows
 
 The aim of this project is to experiment with the concept of windows and how 
 people act in their presence. By having dynamic windows that react to user 
