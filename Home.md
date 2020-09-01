@@ -16,8 +16,8 @@ quo.
 Video presentation visible on [Vimeo](https://vimeo.com/57203001) and [YouTube](https://youtu.be/nKyu3qlEj_Y).
 
 ## Wikimap
-* [[Prototype - Behavior]
-* [[Prototype: - Technical Description]]
+* [[Prototype - Behavior]]
+* [[Prototype - Technical Description]]
 * [[Setup and Dependencies]]
 * [[Contents & Instructions]]
 * [[Development Journal]]
